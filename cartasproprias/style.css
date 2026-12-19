@@ -1448,3 +1448,110 @@ tr:hover:not(tr:nth-child(1)) td[realValue]::before {
     max-width: 1000px;
   }
 }
+
+dialog {
+  border: 1px solid #d5dee7;
+  background-color: #f8fafc;
+  color: #263648;
+  box-shadow: 0 24px 70px #00000066;
+}
+
+dialog::backdrop {
+  background-color: #071625bd;
+  backdrop-filter: blur(5px);
+}
+
+dialog h1 {
+  border-bottom-color: #c99b3b;
+  background-color: #f8fafc;
+  color: #19324b;
+  letter-spacing: 0.03em;
+}
+
+#valorCotas {
+  mask-image: none;
+}
+
+#res {
+  padding: 14px;
+  border: 1px solid #dce3eb;
+  border-radius: 12px;
+  background-color: #fff;
+  color: #263648;
+  box-shadow: 0 4px 14px #19324b0d;
+}
+
+#res p {
+  color: #263648;
+  line-height: 1.5;
+}
+
+#res p strong {
+  color: #19324b;
+}
+
+.commission-box {
+  width: 100%;
+  max-width: 100%;
+  border: 1px solid #dce3eb;
+  border-radius: 14px;
+  background-color: #eef3f8;
+  box-shadow: 0 8px 18px #19324b12;
+  color: #263648;
+}
+
+.commission-box > p {
+  color: #263648;
+  font-weight: 700;
+}
+
+.commission-box #result {
+  border-radius: 8px;
+  background-color: #19324b;
+  color: #fff;
+  font-weight: 700;
+  padding: 4px 10px;
+}
+
+.botoesComissao {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.botoesComissao .percentInput {
+  min-width: 42px;
+  border: 1px solid #bac7d5;
+  border-radius: 8px;
+  background-color: #fff;
+  box-shadow: none;
+  color: #19324b;
+  font-weight: 700;
+}
+
+.commission-box .botoesComissao .percentInput:hover {
+  z-index: auto;
+  transform: translateY(-1px);
+  border-color: #c99b3b;
+  background-color: #fff1cf;
+  color: #19324b;
+}
+
+.commission-box .botoesComissao .percentInput:focus-visible {
+  outline: 3px solid #c99b3b;
+  outline-offset: 2px;
+}
+
+.btn-close {
+  border: 1px solid #fff !important;
+  background-color: #19324b !important;
+  box-shadow: 0 4px 12px #19324b40;
+  color: #fff !important;
+  text-shadow: none;
+}
+
+.btn-close:hover {
+  transform: none;
+  background-color: #244767 !important;
+}
