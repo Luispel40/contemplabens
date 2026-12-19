@@ -1,4 +1,4 @@
-import { selectShortestSimilarQuotas } from "./quota-selection.js";
+import { selectShortestSimilarQuotas } from "./quota-selection.js?v=3.5";
 
 export async function loadTableData() {
   const urlCSV =

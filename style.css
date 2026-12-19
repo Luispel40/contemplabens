@@ -1073,3 +1073,378 @@ button[disabled] {
   top: 2px;
   right: 2px;
 }
+
+.ritz {
+  --table-text: #263648;
+  --table-border: #dce3eb;
+  --table-header: #19324b;
+  --table-row-hover: #edf4fa;
+  border: 1px solid var(--table-border);
+  border-radius: 10px;
+  box-shadow: 0 8px 24px #0b17241c;
+  scrollbar-color: #aab8c7 #f4f7fa;
+}
+
+.ritz::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+  background-color: #f4f7fa;
+}
+
+.ritz::-webkit-scrollbar-thumb {
+  background-color: #aab8c7;
+  border: 2px solid #f4f7fa;
+  border-radius: 10px;
+}
+
+.demarcation {
+  background-color: #edf2f7;
+  color: #536579;
+  font-size: 1.2rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.demarcation th,
+.demarcation td {
+  border-color: #dce3eb !important;
+}
+
+tr td {
+  border-color: #dce3eb;
+  color: var(--table-text);
+  font-size: 1.15rem;
+  line-height: 1.35;
+}
+
+td[realValue]::before {
+  background-color: #fff;
+  color: var(--table-text);
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
+tr:nth-child(even) {
+  background-color: #f4f7fa;
+}
+
+tr:nth-child(even) td[realValue]::before {
+  background-color: #f4f7fa;
+}
+
+tr:nth-child(1) {
+  background-color: var(--table-header);
+  box-shadow: 0 2px 6px #0b172433;
+}
+
+tr:nth-child(1) td {
+  border-color: #35506a;
+  color: #fff;
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+tr[disponibility="Reservada"] {
+  background-color: #fff0ef !important;
+}
+
+tr[disponibility="Reservada"] td[realValue]::before {
+  background-color: #fff0ef !important;
+}
+
+tr[disponibility="Vendida"] {
+  background-color: #e9edf2 !important;
+}
+
+tr[disponibility="Vendida"] td[realValue]::before {
+  background-color: #e9edf2 !important;
+}
+
+tr[disponibility="Destaque"] {
+  background-color: #fff7df !important;
+}
+
+tr[disponibility="Destaque"] td[realValue]::before {
+  background-color: #fff7df !important;
+}
+
+tr:not(tr:nth-child(1)) {
+  transition: background-color 0.18s ease;
+}
+
+tr:hover:not(tr:nth-child(1)) {
+  transform: none;
+  background-color: var(--table-row-hover);
+  box-shadow: inset 3px 0 #c99b3b;
+}
+
+tr:hover:not(tr:nth-child(1)) td[realValue]::before {
+  background-color: var(--table-row-hover);
+}
+
+.menu {
+  width: 280px;
+  right: -280px;
+  background: linear-gradient(155deg, #19324b, #101c29 78%);
+  border-left: 3px solid #c99b3b;
+  box-shadow: -16px 0 36px #00000055;
+}
+
+.menu.active {
+  right: 0;
+}
+
+.menu .menu-back button {
+  display: grid;
+  width: 40px;
+  height: 40px;
+  place-items: center;
+  border: 1px solid #ffffff24;
+  border-radius: 10px;
+  background: #ffffff12;
+  box-shadow: none;
+  color: #fff;
+}
+
+.menu .menu-items {
+  width: 100%;
+  align-items: stretch;
+  gap: 8px;
+  padding: 0 22px;
+}
+
+.menu .menu-items a {
+  display: flex;
+  min-height: 48px;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0;
+  padding: 0 14px;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  color: #e8eef5;
+  font-weight: 600;
+  transition:
+    background-color 0.18s ease,
+    border-color 0.18s ease,
+    color 0.18s ease;
+}
+
+.menu .menu-items a:hover {
+  border-color: #ffffff1a;
+  background-color: #ffffff0f;
+  color: #f2d394;
+  text-decoration: none;
+}
+
+#reloadPageButton {
+  justify-content: center;
+}
+
+.hamburger {
+  z-index: 99998;
+  display: grid;
+  width: 46px;
+  height: 46px;
+  place-items: center;
+  padding: 0;
+  border: 1px solid #ffffff35;
+  border-radius: 12px;
+  background: #19324b !important;
+  box-shadow: 0 5px 16px #00000035;
+  color: #fff;
+  font-size: 24px;
+}
+
+.hamburger:hover {
+  transform: none;
+  background: #244767 !important;
+}
+
+.controles {
+  background: linear-gradient(180deg, #1d2732, #171717);
+  border-bottom-color: #c99b3b70;
+}
+
+.controles .pesquisa {
+  height: 54px;
+  align-items: stretch;
+  border: 1px solid #d5dee7;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 6px 18px #00000026;
+  transition:
+    border-color 0.18s ease,
+    box-shadow 0.18s ease;
+}
+
+.controles .pesquisa:focus-within {
+  border-color: #c99b3b;
+  box-shadow: 0 0 0 3px #c99b3b38, 0 6px 18px #00000026;
+}
+
+.controles .fa-magnifying-glass {
+  display: grid;
+  flex: 0 0 52px;
+  width: 52px;
+  place-items: center;
+  margin: 0;
+  background: #c99b3b;
+}
+
+#searchInput {
+  min-width: 0;
+  height: 100%;
+  padding: 0 16px;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #263648;
+  font-size: 1.5rem;
+  text-align: left;
+  transition: none;
+}
+
+#searchInput::placeholder {
+  color: #738294;
+}
+
+.pesquisa:hover .fa-magnifying-glass {
+  transform: none;
+}
+
+.pesquisa:hover #searchInput,
+#searchInput:focus {
+  width: 100%;
+  transform: none;
+}
+
+.top-table-buttons {
+  align-items: stretch;
+  gap: 12px !important;
+}
+
+.top-table-buttons button {
+  border: 1px solid #ffffff20;
+  border-radius: 10px;
+  background: #19324b !important;
+  box-shadow: 0 5px 14px #00000024;
+  color: #fff;
+  font-size: 1.3rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  transition:
+    background-color 0.18s ease,
+    box-shadow 0.18s ease,
+    transform 0.18s ease;
+}
+
+.top-table-buttons button:hover {
+  transform: translateY(-1px);
+  background: #244767 !important;
+  box-shadow: 0 8px 18px #00000030;
+}
+
+.top-table-buttons #toggleExportButtons {
+  background: #c99b3b !important;
+  color: #172a3d;
+}
+
+.top-table-buttons #toggleExportButtons:hover {
+  background: #d7ad57 !important;
+}
+
+.top-table-buttons #exportButtons button {
+  border-radius: 8px;
+  background: #19324b !important;
+}
+
+.top-table-buttons .houseOrCarTopButtons {
+  display: flex;
+  gap: 8px;
+}
+
+.displayFilters button {
+  border: 1px solid #ffffff30;
+  border-radius: 10px;
+  background: #19324b !important;
+  color: #fff;
+  font-weight: 700;
+}
+
+.action-special-buttons {
+  border-top: 1px solid #dce3eb;
+  box-shadow: 0 -8px 24px #00000020;
+}
+
+.action-special-buttons button {
+  min-height: 44px;
+  border-radius: 10px;
+  font-weight: 700;
+}
+
+@media (min-width: 768px) {
+  .head,
+  .controles,
+  .top-table-buttons,
+  .tabela {
+    width: min(100%, 1000px);
+    max-width: 1000px;
+  }
+
+  .head {
+    margin-right: auto;
+    margin-left: auto;
+  }
+
+  .controles {
+    margin: 0 auto 32px;
+    padding: 12px 20px;
+  }
+
+  .controles .cont,
+  .controles .valorEntrada {
+    width: 100%;
+    max-width: 1000px;
+  }
+
+  .controles .valorEntrada {
+    height: auto;
+    padding: 10px 0;
+  }
+
+  .top-table-buttons {
+    width: min(calc(100% - 40px), 1000px);
+    max-width: 1000px !important;
+    align-items: stretch;
+  }
+
+  .top-table-buttons > .last-added-button,
+  .top-table-buttons #botoes_download {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .top-table-buttons #botoes_download {
+    width: auto;
+    max-width: 360px;
+    margin: 0;
+  }
+
+  .top-table-buttons .houseOrCarTopButtons button {
+    width: 56px;
+    height: 60px;
+    border-radius: 10px;
+  }
+
+  .tabela {
+    margin: 0 auto;
+  }
+
+  .ritz {
+    width: 100%;
+    max-width: 1000px;
+  }
+}
